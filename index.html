@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Happy Birthday — Elias Osala</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#0b2545">
+</head>
+<body>
+  <div id="celebration-overlay" class="overlay">
+    <div class="overlay-card">
+      <h1>Happy Birthday, <span class="name">Elias Osala</span> 🎉</h1>
+      <p class="subtitle">Tap to start the celebration — music, confetti & surprises await!</p>
+      <div class="overlay-actions">
+        <button id="startBtn" class="btn primary">Start Celebration 🎶</button>
+        <button id="enterMuteBtn" class="btn">Enter Quiet Mode</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <h2 class="glow">Happy Birthday</h2>
+      <h1 class="big">Elias Osala</h1>
+      <p class="lead">May this year bring bold dreams, fearless steps, and pure joy.</p>
+      <div class="cta-row">
+        <a href="#wishes" class="btn gold">Wishes</a>
+        <a href="#gallery" class="btn">Gallery</a>
+        <a href="#memories" class="btn">Memories</a>
+      </div>
+    </div>
+    <canvas id="fireworksCanvas" class="fireworks"></canvas>
+  </header>
+
+  <main>
+   <section id="wishes" class="section wishes cosmic-wishes">
+  <canvas id="starsCanvas"></canvas>
+  <div class="container cosmic-inner">
+    <h3 class="title-glow">Constellation of Wishes ✨</h3>
+    <div class="card cosmic-card">
+      <blockquote>
+        <p>
+          Beneath the endless sky tonight, every star hums your name, Elias.  
+          You’ve walked through quiet storms and brilliant dawns,  
+          leaving trails of courage brighter than constellations.  
+          May this new year unfold like galaxies expanding —  
+          fearless, golden, infinite.  
+        </p>
+        <footer>— Your light reaches farther than you know. 🌠</footer>
+      </blockquote>
+      <div class="mini-actions">
+        <button id="confettiBtn" class="btn cosmic-btn">💫 Send Starlight</button>
+        <button id="wishHeart" class="btn cosmic-btn">❤ Send Love</button>
+      </div>
+    </div>
+  </div>
+</section> 
+
+<section id="wishes" class="section">
+  <div class="container">
+    <h3>Wishes ✨</h3>
+    <div class="card message-card cosmic-wish">
+      <blockquote id="typedWish"></blockquote>
+      <footer>— From the stars, to <strong>Elias Osala</strong></footer>
+    </div>
+  </div>
+</section>
+
+
+    <section id="gallery" class="gallery-section">
+  <h2>Gallery of Golden Memories</h2>
+  <p class="gallery-intro">Every picture tells a story, every smile lights the stars ✨</p>
+  
+  <div class="gallery-grid">
+    <div class="gallery-item">
+      <img src="elias1.jpg" alt="Elias moment 1">
+    </div>
+    <div class="gallery-item">
+      <img src="elias2.jpg" alt="Elias moment 2">     
+    </div>
+    <div class="gallery-item">
+      <img src="elias3.jpg" alt="Elias moment 3">
+    </div>
+    <div class="gallery-item">
+      <img src="elias.4.jpg" alt="Elias moment 4">
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-content" id="lightbox-img">
+  </div>
+</section>
+
+    <section id="memories" class="memories-section">
+  <h2>A Journey Through Time</h2>
+  <p class="memories-intro">Every memory, a heartbeat that echoes through the years 💫</p>
+
+  <div class="timeline">
+    <div class="memory-card left">
+      <div class="content">
+        <h3>First Adventure</h3>
+        <p>The laughter that marked the start of countless unforgettable moments. You’ve always been a spark of joy, Elias.</p>
+        <span class="date">2018</span>
+      </div>
+    </div>
+
+    <div class="memory-card right">
+      <div class="content">
+        <h3>The Bold Leap</h3>
+        <p>Every step you took since then has been a testimony of courage and brilliance. You inspire those who walk beside you.</p>
+        <span class="date">2020</span>
+      </div>
+    </div>
+
+    <div class="memory-card left">
+      <div class="content">
+        <h3>The Triumph</h3>
+        <p>Every challenge turned into a chapter of victory — the universe itself seemed to cheer you on.</p>
+        <span class="date">2023</span>
+      </div>
+    </div>
+
+    <div class="memory-card right">
+      <div class="content">
+        <h3>The Now</h3>
+        <p>Here we stand — your light shines brighter than ever. May your days ahead be golden and infinite, Elias Osala 🌟</p>
+        <span class="date">2025</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>Made with ❤️ by a friend — enjoy the day, Elias.</p>
+      <div class="controls">
+        <button id="muteToggle" class="btn">🔈 Mute</button>
+        <a href="#" id="downloadBtn" class="btn">Download Card</a>
+      </div>
+    </div>
+  </footer>
+
+  <audio id="bgAudio" src="Mercy-Masika-Happy-Birthday.mp3" loop preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
